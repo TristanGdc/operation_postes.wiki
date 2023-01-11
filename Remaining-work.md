@@ -34,4 +34,6 @@
 
 # Travail effectué :
 
+La page d'accueil existe (pour l'instant elle contient seulement le début du contenu de l'ancienne page d'accueil dans un but de démonstration).
+
 Le système d'authentification est créé. La SPEC_3 n'est néanmoins pas terminée car il n'éxiste pas encore d'interface administrateur permettant d'attribuer des rôles aux utilisateurs.
