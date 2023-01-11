@@ -1,4 +1,4 @@
-#Cahier des charges :
+# Cahier des charges :
 
 ## Spécifications fonctionnelles
 - SPEC_1 Avoir une page d’accueil pour afficher des actualités et autres informations.
