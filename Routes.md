@@ -27,4 +27,4 @@ Note : this is also the default route used for any unrecognized route
 
 - `login` : Handle the login form content.
 
-- `logout` : Log the user out (destroy the session global variable)
+- `logout` : Log the user out (destroy the session global variable).
