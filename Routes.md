@@ -3,8 +3,8 @@
 ## A router is used to distribute the user actions to the proper controller.
 
 ### ControllerMain routes :
-- `home` : display homepage  
-Note : this is also the default route used for any unrecognized route
+- `home` : display homepage.  
+Note : this is also the default route used for any unrecognized route.
  
 
 
