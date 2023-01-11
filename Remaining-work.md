@@ -1,7 +1,7 @@
 # Cahier des charges :
 
 ## Spécifications fonctionnelles
-- SPEC_1 Avoir une page d’accueil pour afficher des actualités et autres informations.
+- *SPEC_1 Avoir une page d’accueil pour afficher des actualités et autres informations.*
 - SPEC_2 Avoir une page « outils pratiques » pour afficher des informations pratiques.
   - SPEC_2.1 Pouvoir s’inscrire à une liste de diffusion (Koi 2 9 ?).
 - SPEC_3 Pouvoir s’authentifier.
