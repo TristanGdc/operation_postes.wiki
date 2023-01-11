@@ -1,6 +1,6 @@
 # Operation_postes routes
 
-## A router is used to distribute the user actions to the proper controller.
+**A router is used to distribute the user actions to the proper controller.**
 
 ### ControllerMain routes :
 - `home` : Display homepage.  
